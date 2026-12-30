@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ClientSelector | Wedding Song Selection</title>
+  <title>ClientSelector | Song Selection</title>
   <link rel="icon" type="image/png" href="client-selector-logo.png" />
   <style>
 @font-face {
@@ -1132,9 +1132,9 @@ tbody tr:hover {
   </header>
 
   <section class="hero">
-    <h1>Your Wedding Song Selection</h1>
+    <h1>Your Song Selection</h1>
     <p>
-      Search and choose the songs you’d love to hear on your wedding day.<br />
+      Search and choose the songs you’d love to hear at your event.<br />
       You can choose <span class="green">Must Play</span>,
       <span class="gold">Like</span>, or
       <span class="red">Do Not Play</span>.
@@ -1357,7 +1357,7 @@ function applyEventConfigToPage() {
   const dateEl = document.getElementById("weddingDate");
 
   if (coupleEl) {
-    coupleEl.textContent = EVENT_CONFIG.coupleName || "Wedding Song Selection";
+    coupleEl.textContent = EVENT_CONFIG.coupleName || "Song Selection";
   }
 
  if (dateEl) {
@@ -2226,7 +2226,7 @@ function submitSelectionJson() {
 
   const sure =
     confirm(
-      `Submit your wedding song selection?\n\n` +
+      `Submit your song selection?\n\n` +
       `Must Play: ${data.counts.mustPlay}\n` +
       `Like: ${data.counts.like}\n` +
       `Do Not Play: ${data.counts.doNotPlay}`
@@ -2307,7 +2307,7 @@ exportBtn.textContent = "Submit My Selection";
     closeReviewModal();
 
     alert(
-      "Thank you — your wedding song selection has been submitted."
+      "Thank you — your song selection has been submitted."
     );
 
     return;
